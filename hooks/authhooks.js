@@ -6,13 +6,7 @@ async function loginToOrangeHRM(page) {
 
     await loginPage.openUrl();
 
-    await loginPage.login(
-
-        process.env.APP_USERNAME,
-
-        process.env.APP_PASSWORD
-
-    );
+    await loginPage.login(process.env.APP_USERNAME,process.env.APP_PASSWORD);
 
 }
 

@@ -1,0 +1,3 @@
+module.exports ={
+    mainmenu: '//span[@class="oxd-text oxd-text--span oxd-main-menu-item--name"]'
+}
